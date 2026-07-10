@@ -1,0 +1,31 @@
+{
+  "realm": "greator",
+  "enabled": true,
+  "clients": [
+    {
+      "clientId": "greator-keycloak-client",
+      "secret": "KJCyfj7J6SOhcQr6pL4dn5mW7iONAQkH",
+      "redirectUris": ["http://localhost:8081/auth/*"],
+      "directAccessGrantsEnabled": true,
+      "publicClient": false
+    }
+  ],
+  "users": [
+    {
+      "username": "admin",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Admin",
+      "lastName": "User",
+      "email": "admin@greator.com",
+      "createdTimestamp": 1702350094000,
+      "credentials": [
+        {
+          "type": "password",
+          "value": "admin",
+          "temporary": false
+        }
+      ]
+    }
+  ]
+}
